@@ -35,8 +35,8 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
 5. Congrats! Your VSCode should now be setup for Remote SSH. To connect, repeat the steps in (3). Start editing files with `code <file>`
 
 ## Additional Notes
-- Make sure you have the Python extension downloaded if you do not have it already!
-- When developing, I recommend opening the home directory in VSCode, that way you can see all the files.
+- Make sure you have VSCode's Python extension downloaded if you do not have it already!
+- When developing, I recommend opening the home directory in VSCode, that way you can see all your files.
 - Once you have set up your remote development environment, ensure VSCode uses the correct Python interpreter.
   1. In VSCode, while ssh'ed, press `Ctrl+Shift+P`. 
   2. Search for "Python: Select Interpreter" and select that option.
