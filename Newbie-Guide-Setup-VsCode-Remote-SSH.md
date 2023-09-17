@@ -1,0 +1,43 @@
+# Setup Remote SSH
+## Overview
+This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru server. Additional steps to setup the other servers like gauss will be noted along the way.
+
+## Guide
+1. Start by opening VSCode, and adding the "Remote - SSH" extension.
+2. Next, add the server you wish to connect to as an ssh host
+   1. Click the blue button in the bottom left corner
+   2. Select "Connect to Host..." > "+ Add New SSH Host..."
+   3. Enter `ssh <username>@gebru.csse.rose-hulman.edu`
+   4. It will prompt you to choose a configuration file. Select `C:\Users\<username>\.ssh\config`
+   5. Optionally: To add the other servers, repeat these steps, but swap out gebru with the name of the server you wish to use.
+3. Ensure you have done step 2 correctly by ssh'ing into gebru.
+   1. Click the blue button in the bottom left corner.
+   2. Select "Connect to Host..." > "gebru.csse.rose-hulman.edu"
+   3. It will prompt you for a platform. Choose "Linux".
+   4. It may prompt you about a fingerprint, select "Continue"
+   5. Once prompted for a password, enter your Rose-Hulman password.
+4. Optionally, you may setup password-less ssh.
+   1. On your Windows computer, ensure that you already have an ssh key.
+      1. Open an Powershell or Git Bash terminal and navigate to `C:\Users\<username>\.ssh`
+      2. Type `dir`
+      3. Make sure you have a file named `id_rsa.pub` or a similarly named file. If so, move on to 4ii.
+      4. If you do not have such a file, generate it with `ssh-keygen`.
+      5. Press enter to save the key to the default file.
+      6. When asked for a password, press enter for no password.
+   2. Add the key to the server.
+      - Note: These steps will not need to be reproduced for the other servers.
+      1. Open a Git Bash terminal, or if you don't have Git Bash, a Powershell terminal.
+      2. If in Git Bash, enter `ssh-copy-id <username>@gebru.csse-rose-hulman.edu`. If in Powershell, enter `C:\Users\<username>\.ssh\id_rsa.pub | ssh <username>@gebru.csse.rose-hulman.edu "cat >> .ssh/authorized_keys"`
+      3. If prompted about a fingerprint, enter `yes`
+      4. Enter your Rose-Hulman password.
+      5. Test the key has been added by reproducing the steps in (3). It should NOT prompt you for a password.
+5. Congrats! Your VSCode should now be setup for Remote SSH. To connect, repeat the steps in (3).
+
+## Additional Notes
+- Make sure you have the Python extension downloaded if you do not have it already!
+- When developing, I recommend opening the home directory in VSCode, that way you can see all the files.
+- Once you have set up your remote development environment, ensure VSCode uses the correct Python interpreter.
+  1. In VSCode, while ssh'ed, press `Ctrl+Shift+P`. 
+  2. Search for "Python: Select Interpreter" and select that option.
+  3. Select "+ Enter interpreter path..." > "Find..."
+  4. Enter `/home/<username>/senior-research/.venv/bin/python3`
