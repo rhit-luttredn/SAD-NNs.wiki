@@ -31,7 +31,7 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
       3. If prompted about a fingerprint, enter `yes`
       4. Enter your Rose-Hulman password.
       5. Test the key has been added by reproducing the steps in (3). It should NOT prompt you for a password.
-5. Congrats! Your VSCode should now be setup for Remote SSH. To connect, repeat the steps in (3).
+5. Congrats! Your VSCode should now be setup for Remote SSH. To connect, repeat the steps in (3). Start editing files with `code <file>`
 
 ## Additional Notes
 - Make sure you have the Python extension downloaded if you do not have it already!
