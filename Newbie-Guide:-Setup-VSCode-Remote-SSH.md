@@ -20,7 +20,7 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
 4. Optionally, you may setup password-less ssh.
    1. On your Windows computer, ensure that you already have an ssh key.
       1. Open an Powershell or Git Bash terminal and navigate to `C:\Users\<username>\.ssh`
-      2. Type `dir`
+      2. Type `dir`, or `ls` on Git Bash
       3. Make sure you have a file named `id_rsa.pub` or a similarly named file. If so, move on to 4ii.
       4. If you do not have such a file, generate it with `ssh-keygen`.
       5. Press enter to save the key to the default file.
