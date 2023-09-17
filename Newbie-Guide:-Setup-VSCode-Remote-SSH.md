@@ -13,7 +13,7 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
 3. Ensure you have done step 2 correctly by ssh'ing into gebru.
    1. Click the blue button in the bottom left corner.
    2. Select "Connect to Host..." > "gebru.csse.rose-hulman.edu"
-   3. It will prompt you for a platform. Choose "Linux".
+   3. It may prompt you for a platform. Choose "Linux".
    4. It may prompt you about a fingerprint, select "Continue"
    5. Once prompted for a password, enter your Rose-Hulman password.
 4. Optionally, you may setup password-less ssh.
