@@ -46,8 +46,14 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
 
 ### Setup X Server
 In order for the GUI scripts we have to work, you will need to install a Windows X Server application. (Don't worry it's dummy easy)
-1. Download and install [Xming](https://sourceforge.net/projects/xming/)
-2. Run XLaunch and use all the default settings.
-3. **REMEMBER:** XLaunch will stop if you shutdown or restart your computer. You will have to remember to start this application again.
-4. **ALSO REMEMBER:** You can not run any of these GUI scripts on gebru (and probably hinton). You must run them on gauss (or noether).
+1. If you didn't follow this guide to setup your ssh, then you probably don't have X11 forwarding enabled. Make sure that's setup:
+   1. On your local machine, go to `C:\User\<user>\.ssh\config`
+   2. For each server host, add two lines: `ForwardX11 yes` and `ForwardX11Trusted yes`
+   3. UNTESTED: Now Remote SSH should connect with X11 forwarding enabled.
+      - If this happens to not be the case, you should remove the hosts from your ssh config, and just readd them as described in step 2 of the Guide above.
+2. Download and install [Xming](https://sourceforge.net/projects/xming/)
+3. Run XLaunch and use all the default settings.
+   - If you want to stop it, you can see it in your system tray
+4. **REMEMBER:** XLaunch will stop if you shutdown or restart your computer. You will have to remember to start this application again.
+5. **ALSO REMEMBER:** You can not run any of these GUI scripts on gebru (and probably hinton). You must run them on gauss (or noether).
    - I'm guessing this is because gebru doesn't have even an integrated graphics card or something.
