@@ -7,7 +7,8 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
 2. Next, add the server you wish to connect to as an ssh host
    1. Click the blue button in the bottom left corner
    2. Select "Connect to Host..." > "+ Add New SSH Host..."
-   3. Enter `ssh <username>@gebru.csse.rose-hulman.edu`
+   3. Enter `ssh <username>@gebru.csse.rose-hulman.edu -X -Y`
+      - A couple of our scripts require X11 forwarding which allows ssh to send GUI stuff. If you want to get that working, check out the "Setup X Server" section towards the bottom of this page.
    4. It will prompt you to choose a configuration file. Select `C:\Users\<username>\.ssh\config`
    5. Optionally: To add the other servers, repeat these steps, but swap out gebru with the name of the server you wish to use.
 3. Ensure you have done step 2 correctly by ssh'ing into gebru.
@@ -42,3 +43,11 @@ This wiki details how to setup VSCode to remote SSH into Rose-Hulman's gebru ser
   2. Search for "Python: Select Interpreter" and select that option.
   3. Select "+ Enter interpreter path..." > "Find..."
   4. Enter `/home/<username>/senior-research/.venv/bin/python3`
+
+### Setup X Server
+In order for the GUI scripts we have to work, you will need to install a Windows X Server application. (Don't worry it's dummy easy)
+1. Download and install [Xming](https://sourceforge.net/projects/xming/)
+2. Run XLaunch and use all the default settings.
+3. **REMEMBER:** XLaunch will stop if you shutdown or restart your computer. You will have to remember to start this application again.
+4. **ALSO REMEMBER:** You can not run any of these GUI scripts on gebru (and probably hinton). You must run them on gauss (or noether).
+   - I'm guessing this is because gebru doesn't have even an integrated graphics card or something.
