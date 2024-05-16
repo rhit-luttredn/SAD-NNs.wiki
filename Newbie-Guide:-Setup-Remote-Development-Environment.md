@@ -37,5 +37,7 @@ This guide will take you through the steps of setting up your remote development
          6. Now from anywhere, you should be able to use `source sr-activate` to activate the venv.
 4. Clone this repository.
    1. `cd ~/senior-research`
-   2. `git clone git@github.com:rhit-luttredn/SAD-NNs.git`
-5. TODO: Set up repo
+   2. `git clone git@github.com:rhit-luttredn/SAD-NNs.git --recurse-submodules`
+5. Install Poetry and the dependencies (make sure your environment is activated).
+   1. `pip3 install poetry`
+   2. `poetry install`
