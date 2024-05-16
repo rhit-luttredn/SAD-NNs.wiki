@@ -46,5 +46,10 @@ If that didn't work, check inside those folders and see if they contain a `.nfs`
 5. If you're all good, kill it with `kill 1432844`
 6. You should now be able to remove the goofy folders and run poetry install
 
+### Your command line starts with `(sad-nns-py3.11)` instead of `(.venv)`
+If this is true, you should double check that poetry is using the virtual environment you made (spoiler: it probably isnt)
+- Run `which python` and if it isn't pointing the venv you made, then for some reason, poetry probably made it's own venv.
+I don't know how to reproduce this and it never happened to me, only 2 of my teammates. We also have no idea how to fix it because whenever we tried using our own virtual environment, poetry threw a fit. Best advice: deal with it the best you can. Good Luck!
+
 ### If all else fails...
 Sometimes, everything you try fails. I've learned that instead of fighting poetry, often times it's easier to just bomb it! Simply just delete your virtual environment and go through the steps to remake it. Hopefully you haven't been installing stuff with pip :)
