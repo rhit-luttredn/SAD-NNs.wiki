@@ -22,9 +22,9 @@ This guide will take you through the steps of setting up your remote development
    2. `cd ~/senior-research`
    3. Setup python virtual environment for pip
       1. `python3 -m venv .venv`
-         - This creates the virtual environment
+         - This creates the virtual environment named '.venv'
       2. `ln -s ./.venv/bin/activate`
-         - This will create a symbolic link making it easier to activate the venv.
+         - This will create a symbolic link called `activate` making it a little easier to activate the venv.
       3. Use `source activate` to activate the venv. You will see "(.venv)" at the start of your next command line.
          - You must be in the senior-research directory.
       4. Use `deactivate` to deactivate the venv. The "(.venv)" will disappear.
